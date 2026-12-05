@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using these details."
+type: software
+title: "PaperDelta"
+authors:
+  - family-names: Liu
+    given-names: Fanglei
+    orcid: "https://orcid.org/0009-0005-4763-0266"
+repository-code: "https://github.com/amos689/paperdelta"
+license: MIT
