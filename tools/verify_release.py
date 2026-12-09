@@ -9,7 +9,7 @@ from hashlib import sha256
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REPOSITORY = "amos689/paperdelta"
+REPOSITORY = "Fanglei-Liu/paperdelta"
 
 
 def validate_ci_jobs(jobs):

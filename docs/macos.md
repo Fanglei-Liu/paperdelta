@@ -3,7 +3,7 @@
 [简体中文](zh-CN/macos.md)
 
 Install from the public repository using the [Mac quick start](../START_ON_MAC.en.md),
-or use a wheel from [GitHub Releases](https://github.com/amos689/paperdelta/releases).
+or use a wheel from [GitHub Releases](https://github.com/Fanglei-Liu/paperdelta/releases).
 Create a new environment on the Mac. The quick start also preserves the original
 local transfer procedure for reproducing the first native validation; those
 historical transfer archives are not included in a GitHub clone.
@@ -27,7 +27,7 @@ These labels follow the
 [GitHub runner reference](https://docs.github.com/en/actions/reference/runners/github-hosted-runners).
 They pin the OS family and architecture, not an immutable image. Actual host
 and interpreter versions are recorded per run. See
-[Actions results and artifacts](https://github.com/amos689/paperdelta/actions/workflows/ci.yml)
+[Actions results and artifacts](https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml)
 for remote execution; those results are separate from the local return above.
 
 The [Python macOS installers](https://docs.python.org/3/using/mac.html) provide

@@ -62,7 +62,7 @@ def sarif_report(report, report_path="report.html"):
                     "driver": {
                         "name": "PaperDelta",
                         "semanticVersion": __version__,
-                        "informationUri": "https://github.com/amos689/paperdelta",
+                        "informationUri": "https://github.com/Fanglei-Liu/paperdelta",
                         "rules": [{"id": rule} for rule in sorted({d["ruleId"] for d in results})],
                     }
                 },

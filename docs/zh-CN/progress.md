@@ -10,8 +10,8 @@
 a2 有独立[本地验收决定](release-acceptance.md)，新功能须单独验证。项目方接受机器
 本地测试及开发者/首位使用者判断，真人反馈放到上线后。Apple Silicon Mac
 原生验证已[单独记录](macos-validation-2026-10-03.md)。后续远程验证按提交保存在
-[Actions](https://github.com/amos689/paperdelta/actions/workflows/ci.yml)，公开安装产物及
-各版限制见 [GitHub Releases](https://github.com/amos689/paperdelta/releases)。
+[Actions](https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml)，公开安装产物及
+各版限制见 [GitHub Releases](https://github.com/Fanglei-Liu/paperdelta/releases)。
 
 ## v0.2 实现与已记录检查点
 
@@ -25,7 +25,7 @@ a2 有独立[本地验收决定](release-acceptance.md)，新功能须单独验�
 | 共用构造器 / MCP | 十三个只读工具，枚举选项及可执行步骤，不确认、不改论文 | [构造器检查点](../evidence/v0.2-builder.json)：226 通过、3 项 POSIX 跳过；真实 stdio 分步提案测试 |
 | 本地模型跟进 | v2/v3 独立协议及原始失败 | [结果](staged-model-evaluation.md)：v2 有效操作 0/12、v3 3/15；都没有有效完整提案或必要拒答 |
 | 文档 | 28 对维护页面、可执行双语教程、当前截图及演示字幕 | [贡献规则](../../CONTRIBUTING.zh-CN.md)、[最终验收](v0.2-acceptance.md) |
-| 隐私 | 仓库提交邮箱及维护者元数据使用已验证 GitHub noreply | `101008326+amos689@users.noreply.github.com`，未改全局身份 |
+| 隐私 | 仓库提交邮箱及维护者元数据使用已验证 GitHub noreply | `101008326+Fanglei-Liu@users.noreply.github.com`，未改全局身份 |
 
 [最终验收](v0.2-acceptance.md)补充了 Windows 安装包矩阵、Linux 运行及环境修正、
 语料/兼容/浏览器/性能、实际开发者操作和产物身份。早期检查点保留原范围，

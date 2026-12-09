@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/amos689/paperdelta/actions/workflows/ci.yml"><img src="https://github.com/amos689/paperdelta/actions/workflows/ci.yml/badge.svg?branch=main" alt="Cross-platform checks"></a>
-  <a href="https://github.com/amos689/paperdelta/releases/tag/v2.0.0"><img src="docs/assets/badges/release.svg" alt="Release 2.0.0"></a>
+  <a href="https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml"><img src="https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml/badge.svg?branch=main" alt="Cross-platform checks"></a>
+  <a href="https://github.com/Fanglei-Liu/paperdelta/releases/tag/v2.0.0"><img src="docs/assets/badges/release.svg" alt="Release 2.0.0"></a>
   <a href="LICENSE"><img src="docs/assets/badges/license.en.svg" alt="MIT license for original code"></a>
 </p>
 
@@ -25,15 +25,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/amos689/paperdelta/actions/workflows/ci.yml"><img src="docs/assets/badges/platforms.en.svg" alt="Tested on Windows, Linux and macOS"></a>
+  <a href="https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml"><img src="docs/assets/badges/platforms.en.svg" alt="Tested on Windows, Linux and macOS"></a>
   <a href="docs/languages.md"><img src="docs/assets/badges/languages.en.svg" alt="English and Simplified Chinese"></a>
 </p>
 
 <p align="center">
   <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> ·
   <a href="docs/quickstart.md">Quick start</a> ·
-  <a href="https://github.com/amos689/paperdelta/releases">Releases</a> ·
-  <a href="https://github.com/amos689/paperdelta/issues/new/choose">Feedback</a>
+  <a href="https://github.com/Fanglei-Liu/paperdelta/releases">Releases</a> ·
+  <a href="https://github.com/Fanglei-Liu/paperdelta/issues/new/choose">Feedback</a>
 </p>
 
 An accuracy result changes from **84.1% to 80.9%**. The abstract, table and
@@ -115,7 +115,7 @@ The demo command returns 0 on successful creation; its report retains the actual
 check result, normally 1 for the changed scenario. See [demo details](docs/workflows.md).
 
 A wheel, source archive and separately licensed evaluation bundle are also
-available from [GitHub Releases](https://github.com/amos689/paperdelta/releases).
+available from [GitHub Releases](https://github.com/Fanglei-Liu/paperdelta/releases).
 Verify the wheel with the release's `SHA256SUMS`, then run
 `python -m pip install ./paperdelta-2.0.0-py3-none-any.whl`.
 
@@ -221,7 +221,7 @@ extraction identities. Scanned pages and unreliable layouts remain unverified.
 Multiple manuscripts share explicitly declared metrics, with optional source/export
 relations. See the [PDF boundary and workflow](docs/pdf.md).
 
-[Cross-platform CI](https://github.com/amos689/paperdelta/actions/workflows/ci.yml)
+[Cross-platform CI](https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml)
 covers Python 3.11–3.14 on Windows, Linux, Apple Silicon and Intel macOS.
 [Historical validation](docs/v0.2-acceptance.md), [native Mac evidence](docs/macos-validation-2026-10-03.md)
 and [current release checks](docs/v1.1.md) distinguish what each run established.
@@ -229,7 +229,7 @@ and [current release checks](docs/v1.1.md) distinguish what each run established
 ## Development
 
 ```sh
-git clone https://github.com/amos689/paperdelta.git
+git clone https://github.com/Fanglei-Liu/paperdelta.git
 cd paperdelta
 python -m pip install -e '.[dev,mcp]'
 python tools/run_tests.py -q

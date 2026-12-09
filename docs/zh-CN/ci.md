@@ -12,7 +12,7 @@
 仓库 `.github/workflows/ci.yml` 是**工具开发**矩阵：Windows、Linux、macOS，Python
 3.11–3.14，只读权限、测试、静态检查、原创样例验证、代码/评测分包、内容审计和
 JUnit 留存。每个提交的真实结果和可下载证据见
-[Actions 运行记录](https://github.com/amos689/paperdelta/actions/workflows/ci.yml)，
+[Actions 运行记录](https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml)，
 工作流文件本身不构成跨平台证据。
 
 macOS 分为 `macos-15` Apple Silicon 和 `macos-15-intel`，各四个 Python 版本。
@@ -28,10 +28,10 @@ macOS 分为 `macos-15` Apple Silicon 和 `macos-15-intel`，各四个 Python �
 [可复制模板](../../examples/ci/paper-check.yml)检查每个 PR，失败时仍保留产物，最终
 保留检查器退出码。论文输入与检查器分别检出；启用前配置仓库变量：
 
-- `PAPERDELTA_REPOSITORY`：`amos689/paperdelta`，或经审查的可信 fork。
+- `PAPERDELTA_REPOSITORY`：`Fanglei-Liu/paperdelta`，或经审查的可信 fork。
 - `PAPERDELTA_REVISION`：经审查的完整 40 字符提交 SHA。
 
-从[发行版](https://github.com/amos689/paperdelta/releases)选择经审查的提交，复制完整
+从[发行版](https://github.com/Fanglei-Liu/paperdelta/releases)选择经审查的提交，复制完整
 SHA，不要换成可变的分支名称；缺设置时模板会拒绝。需要时更换
 基线名 `submitted-v1`。历史检出使 PR 目标提交可访问；手动运行采用选定提交。
 检查器从固定来源安装；`python -I` 排除论文目录和 `PYTHONPATH` 对导入路径的影响，

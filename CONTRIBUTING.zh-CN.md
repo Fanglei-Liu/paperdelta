@@ -2,7 +2,7 @@
 
 [English](CONTRIBUTING.md)
 
-通过[中英文问题表单](https://github.com/amos689/paperdelta/issues/new/choose)提交缺陷或
+通过[中英文问题表单](https://github.com/Fanglei-Liu/paperdelta/issues/new/choose)提交缺陷或
 功能建议，附上命令、版本及最小原创论文/数据样例。附件中移除私人路径、凭据及
 未公开研究内容。安全漏洞请按[安全政策](SECURITY.zh-CN.md)私下报告。
 

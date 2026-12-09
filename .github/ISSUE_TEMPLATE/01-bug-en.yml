@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        [切换到中文](https://github.com/amos689/paperdelta/issues/new?template=02-bug-zh-CN.yml).
-        For vulnerabilities, use [private reporting](https://github.com/amos689/paperdelta/security/advisories/new).
+        [切换到中文](https://github.com/Fanglei-Liu/paperdelta/issues/new?template=02-bug-zh-CN.yml).
+        For vulnerabilities, use [private reporting](https://github.com/Fanglei-Liu/paperdelta/security/advisories/new).
         Use a small original or synthetic example; omit secrets and unpublished research.
   - type: input
     id: environment

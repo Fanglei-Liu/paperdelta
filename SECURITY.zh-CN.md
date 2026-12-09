@@ -7,7 +7,7 @@
 
 ## 私下报告漏洞
 
-请使用 [GitHub 私密漏洞报告](https://github.com/amos689/paperdelta/security/advisories/new)，
+请使用 [GitHub 私密漏洞报告](https://github.com/Fanglei-Liu/paperdelta/security/advisories/new)，
 提供受影响版本、最小复现、预期边界和实际影响。中文和英文均可。尽量使用合成的
 论文与数据输入，不提交凭据或私人研究材料。
 

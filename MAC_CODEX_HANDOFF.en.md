@@ -96,7 +96,7 @@ After verification and before edits, establish a local Git baseline for a reliab
 patch. If the extracted project has no `.git`, use `git init -b mac-validation` in
 that directory. Otherwise inspect status and preserve existing changes. Set only
 repository-local `user.name=PaperDelta contributors` and
-`user.email=101008326+amos689@users.noreply.github.com`. Add only manifest-verified
+`user.email=101008326+Fanglei-Liu@users.noreply.github.com`. Add only manifest-verified
 project files, excluding `build/`, environments, caches and generated egg-info;
 commit the received baseline and record its ID. This local ID will differ from
 the Windows baseline. Do not change global Git identity.

@@ -199,7 +199,7 @@ SHA256 checksums. No package-index release is available.
 
 [Local acceptance](docs/v0.2-acceptance.md) and
 [native Apple Silicon results](docs/macos-validation-2026-10-03.md) retain exact
-commands, identities and failures. The [Actions matrix](https://github.com/amos689/paperdelta/actions/workflows/ci.yml)
+commands, identities and failures. The [Actions matrix](https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml)
 covers Python 3.11–3.14 on Windows, Linux and both Mac architectures; inspect the
 release commit's run and artifacts for its actual results.
 

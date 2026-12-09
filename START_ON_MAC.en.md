@@ -20,7 +20,7 @@ The demo and report are included in the package. Use the GitHub checkout below f
 Use Python 3.11+ and run in a Mac terminal:
 
 ```sh
-git clone https://github.com/amos689/paperdelta.git
+git clone https://github.com/Fanglei-Liu/paperdelta.git
 cd paperdelta
 python3 -m venv .venv
 source .venv/bin/activate
@@ -31,7 +31,7 @@ python tools/demo.py --out build/demo
 
 Open `build/demo/comparison-reversed/review/report.html`. Connect your own paper
 with the [quick start](docs/quickstart.md); see
-[Actions](https://github.com/amos689/paperdelta/actions/workflows/ci.yml) for each
+[Actions](https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml) for each
 Mac architecture's results. To continue development, open the cloned `paperdelta`
 folder as the project in Codex on the Mac. Development dependencies and checks are
 in [Contributing](CONTRIBUTING.md).

@@ -76,7 +76,7 @@ def labelled_pdf(case="plain", *, values=VALUES, prefix="Result", shift=0):
         size = (595.2756, 841.8898)
     stream = io.BytesIO()
     canvas = Canvas(stream, pagesize=size, invariant=1)
-    canvas.setAuthor("amos689")
+    canvas.setAuthor("Fanglei-Liu")
     font = {
         "serif": "Times-Roman",
         "monospace": "Courier",

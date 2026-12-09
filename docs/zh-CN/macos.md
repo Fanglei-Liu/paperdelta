@@ -3,7 +3,7 @@
 [English](../macos.md)
 
 按 [Mac 快速开始](../../START_ON_MAC.md)从公开仓库安装，或使用
-[GitHub 发行版](https://github.com/amos689/paperdelta/releases)中的 wheel，并在 Mac
+[GitHub 发行版](https://github.com/Fanglei-Liu/paperdelta/releases)中的 wheel，并在 Mac
 重新创建环境。快速开始还保留了首次原生验证的本地迁移步骤；这些历史迁移包不随
 GitHub 克隆分发。
 
@@ -23,7 +23,7 @@ macOS 工作流配置了八种组合：
 
 标签来自 [GitHub 运行器说明](https://docs.github.com/en/actions/reference/runners/github-hosted-runners)，
 指定系统系列及架构，并非固定镜像。每次运行记录实际主机和解释器版本，远程执行
-见 [Actions 结果与产物](https://github.com/amos689/paperdelta/actions/workflows/ci.yml)，
+见 [Actions 结果与产物](https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml)，
 与上面的本地回传记录分开保存。
 
 [Python macOS 安装器](https://docs.python.org/3/using/mac.html)提供支持两种架构的

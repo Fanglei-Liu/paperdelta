@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   verify:
-    if: github.repository == 'amos689/paperdelta' && (github.event_name == 'workflow_dispatch' || !github.event.release.prerelease)
+    if: github.repository_id == '1402940753' && (github.event_name == 'workflow_dispatch' || !github.event.release.prerelease)
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:

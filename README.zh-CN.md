@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/amos689/paperdelta/actions/workflows/ci.yml"><img src="https://github.com/amos689/paperdelta/actions/workflows/ci.yml/badge.svg?branch=main" alt="跨平台检查状态"></a>
-  <a href="https://github.com/amos689/paperdelta/releases/tag/v2.0.0"><img src="docs/assets/badges/release.svg" alt="正式版 2.0.0"></a>
+  <a href="https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml"><img src="https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml/badge.svg?branch=main" alt="跨平台检查状态"></a>
+  <a href="https://github.com/Fanglei-Liu/paperdelta/releases/tag/v2.0.0"><img src="docs/assets/badges/release.svg" alt="正式版 2.0.0"></a>
   <a href="LICENSE"><img src="docs/assets/badges/license.zh-CN.svg" alt="原创代码采用 MIT 许可"></a>
 </p>
 
@@ -25,15 +25,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/amos689/paperdelta/actions/workflows/ci.yml"><img src="docs/assets/badges/platforms.zh-CN.svg" alt="已在 Windows、Linux、macOS 测试"></a>
+  <a href="https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml"><img src="docs/assets/badges/platforms.zh-CN.svg" alt="已在 Windows、Linux、macOS 测试"></a>
   <a href="docs/zh-CN/languages.md"><img src="docs/assets/badges/languages.zh-CN.svg" alt="支持英文与简体中文"></a>
 </p>
 
 <p align="center">
   <a href="README.md">English</a> · <strong>简体中文</strong> ·
   <a href="docs/zh-CN/quickstart.md">快速开始</a> ·
-  <a href="https://github.com/amos689/paperdelta/releases">下载发行版</a> ·
-  <a href="https://github.com/amos689/paperdelta/issues/new/choose">问题反馈</a>
+  <a href="https://github.com/Fanglei-Liu/paperdelta/releases">下载发行版</a> ·
+  <a href="https://github.com/Fanglei-Liu/paperdelta/issues/new/choose">问题反馈</a>
 </p>
 
 准确率从 **84.1% 变为 80.9%**，摘要、表格和附录仍保留旧数字，正文中
@@ -106,7 +106,7 @@ paperdelta --lang zh-CN demo --out paperdelta-demo --open
 差异。每次运行需指定新的 `--out` 目录。演示创建成功退出 0，报告仍保留实际检查
 结果，变化场景通常为 1。详见[演示说明](docs/zh-CN/workflows.md)。
 
-也可从 [GitHub Releases](https://github.com/amos689/paperdelta/releases) 下载 wheel、
+也可从 [GitHub Releases](https://github.com/Fanglei-Liu/paperdelta/releases) 下载 wheel、
 源码包及单独许可的评测材料。将 wheel 与发行页的 `SHA256SUMS` 核对后，运行
 `python -m pip install ./paperdelta-2.0.0-py3-none-any.whl`。
 
@@ -195,7 +195,7 @@ Agent 选择候选 ID，由程序组装复杂提案。会话在内存中保存�
 不可靠版式保持未验证。多稿件共享明确声明的指标，可以额外声明源稿与导出稿关系。
 参见 [PDF 边界与工作流](docs/zh-CN/pdf.md)。
 
-[跨平台 CI](https://github.com/amos689/paperdelta/actions/workflows/ci.yml) 覆盖 Windows、
+[跨平台 CI](https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml) 覆盖 Windows、
 Linux、Apple Silicon 和 Intel macOS 的 Python 3.11–3.14。
 [历史验收](docs/zh-CN/v0.2-acceptance.md)、[Mac 实机记录](docs/zh-CN/macos-validation-2026-10-03.md)
 及[当前发行检查](docs/zh-CN/v1.3.md)分别说明各次运行验证的范围。
@@ -203,7 +203,7 @@ Linux、Apple Silicon 和 Intel macOS 的 Python 3.11–3.14。
 ## 参与开发
 
 ```sh
-git clone https://github.com/amos689/paperdelta.git
+git clone https://github.com/Fanglei-Liu/paperdelta.git
 cd paperdelta
 python -m pip install -e '.[dev,mcp]'
 python tools/run_tests.py -q

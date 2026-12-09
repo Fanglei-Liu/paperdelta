@@ -17,8 +17,8 @@ capabilities have shipped. The starting release is 0.6.0 at `c133956`.
 ## 0.7 delivery sequence
 
 Released on 2026-10-04 at `1a52bcd221170256090c633b24c79a3bd7c5309c`:
-[17 named CI checks](https://github.com/amos689/paperdelta/actions/runs/37183978866),
-[GitHub release](https://github.com/amos689/paperdelta/releases/tag/v0.7.0),
+[17 named CI checks](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37183978866),
+[GitHub release](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v0.7.0),
 [PyPI](https://pypi.org/project/paperdelta/0.7.0/), and the
 [publication receipt](assets/v0.7/publication.json). Both public Python distributions match
 the release hashes; a fresh installation ran the English and Chinese bundled examples.
@@ -41,8 +41,8 @@ all existing command workflows and machine-report/accepted-configuration compati
 ## 0.8 delivery record
 
 Released on 2026-10-04 at `d73aaeebe457f6331694b1ae77973278c74049f8`:
-[17 named CI checks](https://github.com/amos689/paperdelta/actions/runs/37187210089),
-[GitHub release](https://github.com/amos689/paperdelta/releases/tag/v0.8.0),
+[17 named CI checks](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37187210089),
+[GitHub release](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v0.8.0),
 [PyPI](https://pypi.org/project/paperdelta/0.8.0/), and the
 [publication receipt](assets/v0.8/publication.json). Public artifact hashes match,
 and a fresh installation ran both language demos. The local installed suite passed
@@ -71,8 +71,8 @@ publication receipts. Later-version work remains required until individually ver
 ## 0.9 delivery record
 
 Released on 2026-10-04 at `b983cf442b5e1a3826055f32c0ef0122965fe682`:
-[17 named CI checks](https://github.com/amos689/paperdelta/actions/runs/37191811164),
-[GitHub](https://github.com/amos689/paperdelta/releases/tag/v0.9.0),
+[17 named CI checks](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37191811164),
+[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v0.9.0),
 [PyPI](https://pypi.org/project/paperdelta/0.9.0/) and the
 [publication receipt](assets/v0.9/publication.json). Public hashes match; a fresh
 installation ran both language demos. The final Windows installed suite passed
@@ -85,8 +85,8 @@ licenses retain their bytes.
 ## 1.0 delivery record
 
 Released at `169a3bee0c152ec6a2168426793489547b2bb5b8`:
-[17 CI checks](https://github.com/amos689/paperdelta/actions/runs/37195241435),
-[GitHub release](https://github.com/amos689/paperdelta/releases/tag/v1.0.0),
+[17 CI checks](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37195241435),
+[GitHub release](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.0.0),
 [PyPI](https://pypi.org/project/paperdelta/1.0.0/) and
 [publication receipt](assets/v1.0/publication.json). The installed Windows suite
 passed 596 tests with three POSIX-only skips; eight statistical browser flows
@@ -96,8 +96,8 @@ in a fresh installation. Versions 1.1 and 1.2 have separate delivery records bel
 ## 1.1 delivery record
 
 Released at `b82f63605f76679c2187d5c686fcbaaef391aba8`:
-[17 CI checks](https://github.com/amos689/paperdelta/actions/runs/37200433223),
-[GitHub release](https://github.com/amos689/paperdelta/releases/tag/v1.1.0),
+[17 CI checks](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37200433223),
+[GitHub release](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.1.0),
 [PyPI](https://pypi.org/project/paperdelta/1.1.0/) and
 [publication receipt](assets/v1.1/publication.json). The installed Windows suite
 passed 625 tests with three POSIX-only skips. Eight new bilingual layout browser
@@ -110,8 +110,8 @@ match, and both language demos ran in a fresh public-package installation.
 The 1.2.0 GitHub release failed the strict PyPI description rendering check before upload. Version 1.2.1 corrects that heading and checks description rendering in normal CI; the original tag and failed run are retained.
 
 Released at `eee7d663057cda78e1f461a0f95083204eb7cfaf`:
-[17 CI checks](https://github.com/amos689/paperdelta/actions/runs/37205758394),
-[GitHub release](https://github.com/amos689/paperdelta/releases/tag/v1.2.1),
+[17 CI checks](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37205758394),
+[GitHub release](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.2.1),
 [PyPI](https://pypi.org/project/paperdelta/1.2.1/) and
 [publication receipt](assets/v1.2/publication.json). The final Windows installed
 suite passed 755 tests with three POSIX-only skips. Fourteen new bilingual browser
@@ -150,7 +150,7 @@ successes or a narrower, easier task.
 ## 1.3 delivery record
 
 Released at `72d11bfb3aa11fa3fd094d1fbdec60f31e73b59e`:
-[17 named CI jobs](https://github.com/amos689/paperdelta/actions/runs/37457832186), [GitHub](https://github.com/amos689/paperdelta/releases/tag/v1.3.0),
+[17 named CI jobs](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37457832186), [GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.3.0),
 [PyPI](https://pypi.org/project/paperdelta/1.3.0/) and [publication receipt](assets/v1.3/publication.json).
 The final installed wheel passed 772 tests with three POSIX-only Windows skips,
 eight new bilingual browser flows and thirteen isolated startup checks. Downloaded
@@ -165,8 +165,8 @@ study. Versions 1.4–1.6 remain required and are not represented as delivered.
 
 ## 1.4 delivery record
 
-Released at `2bb274db33e411ba7d94cec3ca611b59dd1f0efc`: [17 named CI jobs](https://github.com/amos689/paperdelta/actions/runs/37475613344),
-[GitHub](https://github.com/amos689/paperdelta/releases/tag/v1.4.0), [PyPI](https://pypi.org/project/paperdelta/1.4.0/) and
+Released at `2bb274db33e411ba7d94cec3ca611b59dd1f0efc`: [17 named CI jobs](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37475613344),
+[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.4.0), [PyPI](https://pypi.org/project/paperdelta/1.4.0/) and
 [public verification](assets/v1.4/publication.json). The exact final wheel passed
 801 tests with three POSIX-only Windows skips. The preserved installed browser
 flows cover six onboarding cases and two shared-definition cases; current-commit
@@ -179,8 +179,8 @@ Versions 1.5 and 1.6 remain required.
 
 ## 1.5 delivery record
 
-Released at `89ea49da2316a1348bb82f74c6adc264c9578ab2`: [17 named CI jobs](https://github.com/amos689/paperdelta/actions/runs/37479991798),
-[GitHub](https://github.com/amos689/paperdelta/releases/tag/v1.5.0), [PyPI](https://pypi.org/project/paperdelta/1.5.0/) and
+Released at `89ea49da2316a1348bb82f74c6adc264c9578ab2`: [17 named CI jobs](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37479991798),
+[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.5.0), [PyPI](https://pypi.org/project/paperdelta/1.5.0/) and
 [public verification](assets/v1.5/publication.json). The installed suite passed
 847 tests with three POSIX-only Windows skips. Ten bilingual browser flows,
 thirteen isolated startup cases, a real composite Action invocation in a fresh
@@ -194,8 +194,8 @@ Version 1.6 remains required.
 
 ## 1.6 delivery record
 
-Released at `57d4bec23c55191a3de4d0982b4b3f65f0eb7c78`: [17 named CI jobs](https://github.com/amos689/paperdelta/actions/runs/37493921506),
-[GitHub](https://github.com/amos689/paperdelta/releases/tag/v1.6.0), [PyPI](https://pypi.org/project/paperdelta/1.6.0/) and
+Released at `57d4bec23c55191a3de4d0982b4b3f65f0eb7c78`: [17 named CI jobs](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37493921506),
+[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.6.0), [PyPI](https://pypi.org/project/paperdelta/1.6.0/) and
 [public verification](assets/v1.6/publication.json). The exact release wheel passed
 893 tests with three POSIX-only Windows skips. Four new bilingual workflow
 browser flows and 40 existing native/evidence/statistics/layout flows passed against
@@ -241,10 +241,10 @@ recruitment is required for release, and authored tests are not described as suc
 ### 1.7 delivery record
 
 Released 2026-10-07 from `e5afa66988a64dc640e5bfe5b4cdd91d70dd02a2`:
-[GitHub](https://github.com/amos689/paperdelta/releases/tag/v1.7.0),
+[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.7.0),
 [PyPI](https://pypi.org/project/paperdelta/1.7.0/), and
 [public verification](assets/v1.7/publication.json). All 17 named
-[CI jobs](https://github.com/amos689/paperdelta/actions/runs/37565566327) passed.
+[CI jobs](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37565566327) passed.
 The exact release wheel passed 924 Windows tests with three POSIX-only skips,
 70 browser cases (68 bilingual flows and two scale cases), and 13 isolated starts.
 Actual published 1.6 drafts and transaction recovery were checked. Public downloads
@@ -257,10 +257,10 @@ The approved 1.8, 1.9 and 2.0 work remains required.
 ### 1.8 delivery record
 
 Released from `947aff70b40c4b7a7c6f9971109473257b23bfc2`:
-[GitHub](https://github.com/amos689/paperdelta/releases/tag/v1.8.0),
+[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.8.0),
 [PyPI](https://pypi.org/project/paperdelta/1.8.0/) and
 [public verification](assets/v1.8/publication.json). All 17 named
-[CI jobs](https://github.com/amos689/paperdelta/actions/runs/37578987684) passed.
+[CI jobs](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37578987684) passed.
 The exact release wheel passed 978 Windows tests with three POSIX-only skips,
 82 installed-browser cases and 13 isolated starts. Actual public 1.7 drafts and
 transactions were restored. Three public artifact hashes match; a fresh public
@@ -276,10 +276,10 @@ The approved 1.9 incremental checks and 2.0 Agent work remain required.
 ### 1.9 delivery record
 
 Released from `a55f93a78f4ebabdfde172bbe88808e4ac483fc3`:
-[GitHub](https://github.com/amos689/paperdelta/releases/tag/v1.9.0),
+[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.9.0),
 [PyPI](https://pypi.org/project/paperdelta/1.9.0/) and the
 [public verification receipt](assets/v1.9/publication.json). All
-[17 named CI jobs](https://github.com/amos689/paperdelta/actions/runs/37585616470)
+[17 named CI jobs](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37585616470)
 passed. The exact released wheel passed 1,010 Windows tests with three POSIX-only
 skips, 82 browser cases, 13 isolated starts, and actual public 1.8 draft and
 transaction recovery. Downloaded distribution/evaluation hashes match; a fresh
@@ -293,9 +293,9 @@ a cause for the first timeout. Approved 2.0 Agent work remains required.
 ### 2.0 delivery record
 
 Released from `f58abb972f1f7b647f3a36cdd130de0e960e36d7`:
-[GitHub](https://github.com/amos689/paperdelta/releases/tag/v2.0.0), [PyPI](https://pypi.org/project/paperdelta/2.0.0/) and the
+[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v2.0.0), [PyPI](https://pypi.org/project/paperdelta/2.0.0/) and the
 [public verification receipt](assets/v2.0/publication.json). All
-[17 named CI jobs](https://github.com/amos689/paperdelta/actions/runs/37602753519) passed. The exact released wheel passed 1,021 Windows
+[17 named CI jobs](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37602753519) passed. The exact released wheel passed 1,021 Windows
 tests with three POSIX-only skips, 92 installed-browser cases, 13 isolated starts,
 and actual public 1.9 draft/transaction recovery. All three actual GitHub downloads
 and both actual PyPI downloads match the release hashes; a fresh public install

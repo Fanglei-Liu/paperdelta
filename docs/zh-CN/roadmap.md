@@ -17,8 +17,8 @@
 ## 0.7 交付顺序
 
 于 2026-10-04 发行，提交为 `1a52bcd221170256090c633b24c79a3bd7c5309c`：
-[17 个指定 CI 检查](https://github.com/amos689/paperdelta/actions/runs/37183978866)、
-[GitHub 正式版](https://github.com/amos689/paperdelta/releases/tag/v0.7.0)、
+[17 个指定 CI 检查](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37183978866)、
+[GitHub 正式版](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v0.7.0)、
 [PyPI](https://pypi.org/project/paperdelta/0.7.0/)及
 [发布记录](../assets/v0.7/publication.json)。两份公开 Python 发行文件与发布哈希一致，
 全新安装环境运行了中英文内置示例。首次 CI 中 Intel macOS/Python 3.12 超过原先
@@ -38,8 +38,8 @@
 ## 0.8 交付记录
 
 于 2026-10-04 发行，提交为 `d73aaeebe457f6331694b1ae77973278c74049f8`：
-[17 个指定 CI 检查](https://github.com/amos689/paperdelta/actions/runs/37187210089)、
-[GitHub 正式版](https://github.com/amos689/paperdelta/releases/tag/v0.8.0)、
+[17 个指定 CI 检查](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37187210089)、
+[GitHub 正式版](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v0.8.0)、
 [PyPI](https://pypi.org/project/paperdelta/0.8.0/)及[发布回执](../assets/v0.8/publication.json)。
 公开发行哈希一致，全新环境运行了两种语言的内置演示。本地安装套件 506 项通过、三项
 POSIX 专属跳过；六条原生格式/语言浏览器流程验证 24 指标、模板、子集确认以及真实
@@ -64,8 +64,8 @@ CLI/MCP 提案导入。同输入流程在 0.6.0 中记录 270 次操作，在 0.
 ## 0.9 交付记录
 
 2026-10-04 发布于 `b983cf442b5e1a3826055f32c0ef0122965fe682`：
-[17 项 CI](https://github.com/amos689/paperdelta/actions/runs/37191811164)、
-[GitHub](https://github.com/amos689/paperdelta/releases/tag/v0.9.0)、
+[17 项 CI](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37191811164)、
+[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v0.9.0)、
 [PyPI](https://pypi.org/project/paperdelta/0.9.0/) 与
 [发布回执](../assets/v0.9/publication.json)。公开包哈希匹配，全新安装的中英文示例通过。
 最终 Windows 安装包通过 550 项测试，跳过 3 项 POSIX 专属测试；6 条新证据格式的
@@ -76,8 +76,8 @@ CLI/MCP 提案导入。同输入流程在 0.6.0 中记录 270 次操作，在 0.
 ## 1.0 交付记录
 
 发行提交 `169a3bee0c152ec6a2168426793489547b2bb5b8`：
-[17 项 CI](https://github.com/amos689/paperdelta/actions/runs/37195241435)、
-[GitHub 发行版](https://github.com/amos689/paperdelta/releases/tag/v1.0.0)、
+[17 项 CI](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37195241435)、
+[GitHub 发行版](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.0.0)、
 [PyPI](https://pypi.org/project/paperdelta/1.0.0/)和
 [公开发行核验](../assets/v1.0/publication.json)。Windows 安装包测试通过 596 项，
 跳过三个 POSIX 专项；八条统计浏览器流程通过。公开包哈希一致，全新安装运行了
@@ -86,8 +86,8 @@ CLI/MCP 提案导入。同输入流程在 0.6.0 中记录 270 次操作，在 0.
 ## 1.1 交付记录
 
 发行提交 `b82f63605f76679c2187d5c686fcbaaef391aba8`：
-[17 项 CI](https://github.com/amos689/paperdelta/actions/runs/37200433223)、
-[GitHub 发行版](https://github.com/amos689/paperdelta/releases/tag/v1.1.0)、
+[17 项 CI](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37200433223)、
+[GitHub 发行版](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.1.0)、
 [PyPI](https://pypi.org/project/paperdelta/1.1.0/)和
 [公开发行核验](../assets/v1.1/publication.json)。Windows 全新安装测试通过 625 项，
 跳过三个 POSIX 专项；新增八条双语排版浏览器流程通过。冻结实现重放复现全部
@@ -99,8 +99,8 @@ CLI/MCP 提案导入。同输入流程在 0.6.0 中记录 270 次操作，在 0.
 1.2.0 GitHub 发行版在上传前未通过 PyPI 说明的严格渲染检查。1.2.1 修正标题并在常规 CI 中提前检查渲染；原标签和失败记录保留。
 
 发行提交为 `eee7d663057cda78e1f461a0f95083204eb7cfaf`：
-[17 个 CI 检查](https://github.com/amos689/paperdelta/actions/runs/37205758394)、
-[GitHub 发行版](https://github.com/amos689/paperdelta/releases/tag/v1.2.1)、
+[17 个 CI 检查](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37205758394)、
+[GitHub 发行版](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.2.1)、
 [PyPI](https://pypi.org/project/paperdelta/1.2.1/)和
 [公开发行核验](../assets/v1.2/publication.json)。Windows 最终安装包通过 755 项测试，
 跳过三项 POSIX 专用测试。十四条新增双语浏览器流程通过，原生冻结重放保留全部
@@ -134,7 +134,7 @@ CLI/MCP 提案导入。同输入流程在 0.6.0 中记录 270 次操作，在 0.
 ## 1.3 交付记录
 
 发行提交为 `72d11bfb3aa11fa3fd094d1fbdec60f31e73b59e`：
-[17 个指定 CI 作业](https://github.com/amos689/paperdelta/actions/runs/37457832186)、[GitHub](https://github.com/amos689/paperdelta/releases/tag/v1.3.0)、
+[17 个指定 CI 作业](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37457832186)、[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.3.0)、
 [PyPI](https://pypi.org/project/paperdelta/1.3.0/)与[发布核验](../assets/v1.3/publication.json)。
 最终安装 wheel 通过 772 项测试，Windows 跳过三项 POSIX 专项；八条新增双语浏览器流程
 和十三项隔离启动检查通过。公开下载的 wheel、源码包和评测包哈希全部匹配，全新公开安装
@@ -146,8 +146,8 @@ CLI/MCP 提案导入。同输入流程在 0.6.0 中记录 270 次操作，在 0.
 
 ## 1.4 交付记录
 
-发行提交 `2bb274db33e411ba7d94cec3ca611b59dd1f0efc`：[17 项指定 CI](https://github.com/amos689/paperdelta/actions/runs/37475613344)、
-[GitHub](https://github.com/amos689/paperdelta/releases/tag/v1.4.0)、[PyPI](https://pypi.org/project/paperdelta/1.4.0/)及
+发行提交 `2bb274db33e411ba7d94cec3ca611b59dd1f0efc`：[17 项指定 CI](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37475613344)、
+[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.4.0)、[PyPI](https://pypi.org/project/paperdelta/1.4.0/)及
 [公开验证](../assets/v1.4/publication.json)。最终精确安装包通过 801 项测试，
 Windows 跳过三项 POSIX 专项。保留的安装包浏览器流程覆盖六条首次接入和两条共用
 定义流程，当前提交的 CI 也通过完整浏览器套件。同输入 LaTeX/CSV 接入由 v0.8 的
@@ -157,8 +157,8 @@ Windows 跳过三项 POSIX 专项。保留的安装包浏览器流程覆盖六�
 
 ## 1.5 交付记录
 
-发行提交为 `89ea49da2316a1348bb82f74c6adc264c9578ab2`：[17 个指定 CI 检查](https://github.com/amos689/paperdelta/actions/runs/37479991798)、
-[GitHub](https://github.com/amos689/paperdelta/releases/tag/v1.5.0)、[PyPI](https://pypi.org/project/paperdelta/1.5.0/)及
+发行提交为 `89ea49da2316a1348bb82f74c6adc264c9578ab2`：[17 个指定 CI 检查](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37479991798)、
+[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.5.0)、[PyPI](https://pypi.org/project/paperdelta/1.5.0/)及
 [公开文件复核](../assets/v1.5/publication.json)。安装包套件 847 项通过，3 项 POSIX 专属测试在 Windows 跳过。
 10 条双语浏览器流程、13 项隔离启动检查、全新仓库中的实际复合 Action、官方 SARIF 模式验证，
 以及真实公开 1.4 草稿恢复均通过。测试与最终 wheel 的 110 个内部文件完全一致，仅归档元数据不同。
@@ -168,8 +168,8 @@ Windows 跳过三项 POSIX 专项。保留的安装包浏览器流程覆盖六�
 
 ## 1.6 交付记录
 
-发行提交为 `57d4bec23c55191a3de4d0982b4b3f65f0eb7c78`：[17 个指定 CI 作业](https://github.com/amos689/paperdelta/actions/runs/37493921506)、
-[GitHub](https://github.com/amos689/paperdelta/releases/tag/v1.6.0)、[PyPI](https://pypi.org/project/paperdelta/1.6.0/)及
+发行提交为 `57d4bec23c55191a3de4d0982b4b3f65f0eb7c78`：[17 个指定 CI 作业](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37493921506)、
+[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.6.0)、[PyPI](https://pypi.org/project/paperdelta/1.6.0/)及
 [公开文件核验](../assets/v1.6/publication.json)。精确的发行 wheel 通过 893 项测试，
 Windows 跳过三项 POSIX 专项。四条新增双语工作流，以及四十条既有原生文档、证据、
 统计和排版浏览器流程均在此安装包上通过。十三项隔离启动检查、真实公开 1.5 草稿恢复通过。
@@ -205,10 +205,10 @@ Windows 跳过三项 POSIX 专项。四条新增双语工作流，以及四十�
 ### 1.7 交付记录
 
 2026-10-07 从 `e5afa66988a64dc640e5bfe5b4cdd91d70dd02a2` 发布：
-[GitHub](https://github.com/amos689/paperdelta/releases/tag/v1.7.0)、
+[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.7.0)、
 [PyPI](https://pypi.org/project/paperdelta/1.7.0/) 和
 [公开核验记录](../assets/v1.7/publication.json)。
-[17 个指定 CI 作业](https://github.com/amos689/paperdelta/actions/runs/37565566327) 全部通过。
+[17 个指定 CI 作业](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37565566327) 全部通过。
 精确发行 wheel 通过 924 项 Windows 测试，跳过三项 POSIX 专项；70 条浏览器用例
 （68 条双语流程及两项规模用例）和 13 项隔离启动通过。验证了真实公开 1.6 草稿升级
 与修改事务恢复。三份公开下载产物的哈希一致，全新公开安装完成五种格式的中英文流程。
@@ -218,10 +218,10 @@ Windows 跳过三项 POSIX 专项。四条新增双语工作流，以及四十�
 ### 1.8 交付记录
 
 从 `947aff70b40c4b7a7c6f9971109473257b23bfc2` 发布：
-[GitHub](https://github.com/amos689/paperdelta/releases/tag/v1.8.0)、
+[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.8.0)、
 [PyPI](https://pypi.org/project/paperdelta/1.8.0/) 和
 [公开核验记录](../assets/v1.8/publication.json)。
-[17 个指定 CI 作业](https://github.com/amos689/paperdelta/actions/runs/37578987684) 全部通过。
+[17 个指定 CI 作业](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37578987684) 全部通过。
 精确发行 wheel 通过 978 项 Windows 测试，跳过三项 POSIX 专项；82 条安装包浏览器用例
 和 13 项隔离启动通过。恢复了真实公开 1.7 草稿与修改事务。三份公开产物哈希一致，
 全新公开安装运行五种稿件格式的中英文流程。Word 批注副本和 PDF 注释副本保留原稿，
@@ -234,10 +234,10 @@ Windows 跳过三项 POSIX 专项。四条新增双语工作流，以及四十�
 ### 1.9 交付记录
 
 从 `a55f93a78f4ebabdfde172bbe88808e4ac483fc3` 发布：
-[GitHub](https://github.com/amos689/paperdelta/releases/tag/v1.9.0)、
+[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v1.9.0)、
 [PyPI](https://pypi.org/project/paperdelta/1.9.0/) 和
 [公开核验记录](../assets/v1.9/publication.json)。
-[17 个指定 CI 作业](https://github.com/amos689/paperdelta/actions/runs/37585616470) 全部通过。
+[17 个指定 CI 作业](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37585616470) 全部通过。
 精确发行 wheel 通过 1,010 项 Windows 测试，跳过三项 POSIX 专项；82 条浏览器用例、
 13 项隔离启动及真实公开 1.8 草稿与修改事务恢复通过。公开发行包与评测包的下载哈希
 一致，全新公开安装完成五种格式的中英文流程。测量负载与失效场景中，完整及增量报告
@@ -248,9 +248,9 @@ Windows 跳过三项 POSIX 专项。四条新增双语工作流，以及四十�
 ### 2.0 交付记录
 
 从 `f58abb972f1f7b647f3a36cdd130de0e960e36d7` 发布：
-[GitHub](https://github.com/amos689/paperdelta/releases/tag/v2.0.0)、[PyPI](https://pypi.org/project/paperdelta/2.0.0/)和
+[GitHub](https://github.com/Fanglei-Liu/paperdelta/releases/tag/v2.0.0)、[PyPI](https://pypi.org/project/paperdelta/2.0.0/)和
 [公开核验记录](../assets/v2.0/publication.json)。
-[17 个指定 CI 作业](https://github.com/amos689/paperdelta/actions/runs/37602753519)全部通过。精确发行 wheel 通过 1,021 项 Windows 测试，
+[17 个指定 CI 作业](https://github.com/Fanglei-Liu/paperdelta/actions/runs/37602753519)全部通过。精确发行 wheel 通过 1,021 项 Windows 测试，
 跳过三项 POSIX 专项，另通过 92 条安装包浏览器用例、13 项隔离启动及真实公开 1.9
 草稿/事务恢复。三份 GitHub 实际下载与两份 PyPI 实际下载均匹配发行哈希；全新公开安装
 完成五种格式的中英文流程。60 条模型记录通过各自冻结实现重放，13 项自建控制没有调用模型。

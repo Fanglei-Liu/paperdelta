@@ -196,7 +196,7 @@ GitHub 发行版提供 wheel、源码包、评测包及 SHA256 校验文件，�
 
 [本地验收](docs/zh-CN/v0.2-acceptance.md)和
 [原生 Apple Silicon 结果](docs/zh-CN/macos-validation-2026-10-03.md)保留准确的命令、
-身份及失败记录。[Actions 矩阵](https://github.com/amos689/paperdelta/actions/workflows/ci.yml)
+身份及失败记录。[Actions 矩阵](https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml)
 覆盖 Windows、Linux 和两种 Mac 架构的 Python 3.11–3.14，实际结果以发行提交的
 运行记录和产物为准。
 

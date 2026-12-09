@@ -15,7 +15,7 @@ The checked-in `.github/workflows/ci.yml` is the **tool development** matrix:
 Windows, Linux and macOS, Python 3.11–3.14, read-only repository permissions,
 tests, lint, owned-example validation, separate code/evaluation package builds,
 archive content audits and preserved JUnit results. See the
-[actual Actions runs](https://github.com/amos689/paperdelta/actions/workflows/ci.yml)
+[actual Actions runs](https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml)
 for each commit's results and downloadable evidence. A workflow file alone is
 not cross-platform compatibility evidence.
 
@@ -37,10 +37,10 @@ keeps report artifacts even on failure and preserves the checker's exit code as
 the final job verdict. It checks out paper inputs and the checker into separate
 directories. Configure these repository variables before enabling it:
 
-- `PAPERDELTA_REPOSITORY`: `amos689/paperdelta`, or your reviewed trusted fork.
+- `PAPERDELTA_REPOSITORY`: `Fanglei-Liu/paperdelta`, or your reviewed trusted fork.
 - `PAPERDELTA_REVISION`: its reviewed full 40-character commit SHA.
 
-Choose a reviewed commit from the [release](https://github.com/amos689/paperdelta/releases)
+Choose a reviewed commit from the [release](https://github.com/Fanglei-Liu/paperdelta/releases)
 and copy its full SHA; do not substitute a mutable branch name. The template rejects
 absent settings.
 Change `submitted-v1` if using another baseline name. Its history checkout makes

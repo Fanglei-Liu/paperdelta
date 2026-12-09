@@ -15,8 +15,8 @@ from paperdelta.models import Config, Display
 
 def build():
     document = Document()
-    document.core_properties.author = "amos689"
-    document.core_properties.last_modified_by = "amos689"
+    document.core_properties.author = "Fanglei-Liu"
+    document.core_properties.last_modified_by = "Fanglei-Liu"
     document.core_properties.comments = ""
     document.core_properties.title = "PaperDelta Word example"
     document.core_properties.created = datetime(2026, 10, 3, tzinfo=UTC)

@@ -80,7 +80,7 @@ x86_64。不要以 Rosetta、Linux 容器或改写 `platform.system()` 代替原
 为生成可靠的改动补丁，在校验后、编辑前建立本机 Git 基线。如果项目本身没有 `.git`，
 可在这个解压目录 `git init -b mac-validation`；已有仓库则先检查状态并保留已有修改。
 使用**仓库局部配置** `user.name=PaperDelta contributors` 和
-`user.email=101008326+amos689@users.noreply.github.com`，不修改全局身份。
+`user.email=101008326+Fanglei-Liu@users.noreply.github.com`，不修改全局身份。
 只加入经清单校验的项目文件，排除 `build/`、环境、缓存及生成的 egg-info，提交接收
 基线并记录本机提交 ID。这个 ID 与 Windows 基线 ID 不同是正常的。
 

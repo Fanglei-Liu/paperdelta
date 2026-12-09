@@ -16,7 +16,7 @@ def build():
     root = Path(__file__).resolve().parents[1] / "src/paperdelta"
     stream = BytesIO()
     canvas = Canvas(stream, pagesize=(600, 800), invariant=1)
-    canvas.setAuthor("amos689")
+    canvas.setAuthor("Fanglei-Liu")
     canvas.setTitle("PaperDelta: original research review example")
     canvas.setFillColorRGB(0.09, 0.43, 0.40)
     canvas.setFont("Helvetica-Bold", 11)

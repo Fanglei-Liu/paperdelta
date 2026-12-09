@@ -20,7 +20,7 @@ paperdelta --lang zh-CN demo --out paperdelta-demo --open
 使用 Python 3.11 以上版本，在 Mac 终端执行：
 
 ```sh
-git clone https://github.com/amos689/paperdelta.git
+git clone https://github.com/Fanglei-Liu/paperdelta.git
 cd paperdelta
 python3 -m venv .venv
 source .venv/bin/activate
@@ -31,7 +31,7 @@ python tools/demo.py --out build/demo
 
 打开 `build/demo/comparison-reversed/review/report.html`，选择简体中文。
 接入自己的论文见[快速开始](docs/zh-CN/quickstart.md)，各 Mac 架构的运行结果见
-[Actions](https://github.com/amos689/paperdelta/actions/workflows/ci.yml)。
+[Actions](https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml)。
 若要继续开发，将克隆后的 `paperdelta` 文件夹作为 Mac 上 Codex 的项目目录；
 开发依赖和检查命令见[贡献指南](CONTRIBUTING.zh-CN.md)。
 

@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        [Switch to English](https://github.com/amos689/paperdelta/issues/new?template=01-bug-en.yml)。
-        安全漏洞请用[私密报告](https://github.com/amos689/paperdelta/security/advisories/new)。
+        [Switch to English](https://github.com/Fanglei-Liu/paperdelta/issues/new?template=01-bug-en.yml)。
+        安全漏洞请用[私密报告](https://github.com/Fanglei-Liu/paperdelta/security/advisories/new)。
         请使用最小原创或合成样例，不要提交密钥或未公开研究内容。
   - type: input
     id: environment

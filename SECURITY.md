@@ -8,7 +8,7 @@ project with best-effort responses and no guaranteed response time.
 
 ## Report a vulnerability privately
 
-Use [GitHub private vulnerability reporting](https://github.com/amos689/paperdelta/security/advisories/new).
+Use [GitHub private vulnerability reporting](https://github.com/Fanglei-Liu/paperdelta/security/advisories/new).
 Include the affected version, a minimal reproduction, expected boundary and
 observed impact. English and Simplified Chinese reports are welcome. Use synthetic
 paper/data inputs where possible; omit credentials and private research material.

@@ -2,7 +2,7 @@
 
 [简体中文](CONTRIBUTING.zh-CN.md)
 
-Use the [English or Chinese issue forms](https://github.com/amos689/paperdelta/issues/new/choose)
+Use the [English or Chinese issue forms](https://github.com/Fanglei-Liu/paperdelta/issues/new/choose)
 for bugs and feature requests. Include the command, version and a minimal original
 paper/data example. Remove private paths, credentials and unpublished research from
 attachments. Report vulnerabilities through the [security policy](SECURITY.md).

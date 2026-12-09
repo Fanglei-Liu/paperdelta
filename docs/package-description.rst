@@ -1,7 +1,7 @@
 PaperDelta
 ==========
 
-`English <#english>`_ · `简体中文 <#chinese>`_ · `GitHub <https://github.com/amos689/paperdelta>`_
+`English <#english>`_ · `简体中文 <#chinese>`_ · `GitHub <https://github.com/Fanglei-Liu/paperdelta>`_
 
 English
 -------
@@ -27,10 +27,10 @@ support repeated review. Reports and CLI prompts support English and Chinese.
 Verified numeric edits have a preview and recovery journal. Twenty-two optional
 MCP tools are available through ``python -m pip install 'paperdelta[mcp]'``.
 
-`Quick start <https://github.com/amos689/paperdelta/blob/main/docs/quickstart.md>`_ ·
-`Workflows <https://github.com/amos689/paperdelta/blob/main/docs/workflows.md>`_ ·
-`Agent guide <https://github.com/amos689/paperdelta/blob/main/docs/agent-guide.md>`_ ·
-`Limits <https://github.com/amos689/paperdelta/blob/main/docs/rules.md>`_
+`Quick start <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/quickstart.md>`_ ·
+`Workflows <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/workflows.md>`_ ·
+`Agent guide <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/agent-guide.md>`_ ·
+`Limits <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/rules.md>`_
 
 Optional Word review: install ``paperdelta[docx]`` and run
 ``paperdelta demo --document docx --out word-demo --open``. Paragraphs and ordinary
@@ -64,10 +64,10 @@ sources are excluded from the Python distributions.
 中英文；验证后的数值修改可预览并通过事务恢复。安装
 ``python -m pip install 'paperdelta[mcp]'`` 可使用二十二个可选 MCP 工具。
 
-`快速开始 <https://github.com/amos689/paperdelta/blob/main/docs/zh-CN/quickstart.md>`_ ·
-`工作流 <https://github.com/amos689/paperdelta/blob/main/docs/zh-CN/workflows.md>`_ ·
-`Agent 指南 <https://github.com/amos689/paperdelta/blob/main/docs/zh-CN/agent-guide.md>`_ ·
-`限制 <https://github.com/amos689/paperdelta/blob/main/docs/zh-CN/rules.md>`_
+`快速开始 <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/zh-CN/quickstart.md>`_ ·
+`工作流 <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/zh-CN/workflows.md>`_ ·
+`Agent 指南 <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/zh-CN/agent-guide.md>`_ ·
+`限制 <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/zh-CN/rules.md>`_
 
 可选 Word 检查：安装 ``paperdelta[docx]`` 后运行
 ``paperdelta --lang zh-CN demo --document docx --out word-demo --open``。
@@ -89,8 +89,8 @@ scans and unreliable content remain unverified. No OCR is performed.
 原页高亮、明确的源稿/导出稿比较和共享指标，可以帮助发现源稿已更新但 PDF 仍过期的
 问题。PDF 保持只读；扫描件及不可靠内容不参与验证，不进行 OCR。
 
-`PDF guide <https://github.com/amos689/paperdelta/blob/main/docs/pdf.md>`_ ·
-`PDF 中文指南 <https://github.com/amos689/paperdelta/blob/main/docs/zh-CN/pdf.md>`_
+`PDF guide <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/pdf.md>`_ ·
+`PDF 中文指南 <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/zh-CN/pdf.md>`_
 
 Research review Studio / 论文审查工作台
 --------------------------------------------------------------------
@@ -109,8 +109,8 @@ No Node.js, cloud account or model key is needed.
 可迁移模板和 CLI/MCP 提案导入支持明确的子集复核，
 无需 Node.js、云账号或模型密钥。
 
-`Workbench guide <https://github.com/amos689/paperdelta/blob/main/docs/studio.md>`_ ·
-`工作台指南 <https://github.com/amos689/paperdelta/blob/main/docs/zh-CN/studio.md>`_
+`Workbench guide <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/studio.md>`_ ·
+`工作台指南 <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/zh-CN/studio.md>`_
 
 Declared statistics
 -------------------
@@ -138,8 +138,8 @@ licensed native study publishes all outcomes, including 4 supported, 4 missed,
 Word 脚注/尾注、常见合并表头与旋转裁切 PDF 保留原位置，原生审查继续只读。
 小规模许可原生试验公开全部结果：首次留出 64 项中支持 4、漏检 4、错位 0、未知 56。
 
-`Native scope and results <https://github.com/amos689/paperdelta/blob/main/docs/v1.1.md>`_ ·
-`原生支持与结果 <https://github.com/amos689/paperdelta/blob/main/docs/zh-CN/v1.1.md>`_
+`Native scope and results <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/v1.1.md>`_ ·
+`原生支持与结果 <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/zh-CN/v1.1.md>`_
 
 Static sources in 1.2 / 1.2 静态源码
 ----------------------------------------
@@ -157,8 +157,8 @@ and unsupported syntax remain unverified. Nothing is executed during checking.
 自 1.7 起，可明确复核数值补丁后修改受支持的字面区间，并保留恢复。代码、元数据、
 动态包含及不支持语法保持未验证，检查不执行代码。
 
-`Static-source guide <https://github.com/amos689/paperdelta/blob/main/docs/markdown-quarto.md>`_ ·
-`静态源码指南 <https://github.com/amos689/paperdelta/blob/main/docs/zh-CN/markdown-quarto.md>`_
+`Static-source guide <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/markdown-quarto.md>`_ ·
+`静态源码指南 <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/zh-CN/markdown-quarto.md>`_
 
 Experiment-to-paper review in 1.6 / 1.6 实验到论文的审查
 --------------------------------------------------------
@@ -177,8 +177,8 @@ Unchanged hashes establish file identity, not causality or scientific validity.
 ``provenance run --command ...`` 命令只观察明确给出的命令，之后仍需复核。
 哈希一致表示文件身份不变，不证明因果关系或科学有效性。
 
-`1.6 guide <https://github.com/amos689/paperdelta/blob/main/docs/v1.6.md>`_ ·
-`1.6 中文指南 <https://github.com/amos689/paperdelta/blob/main/docs/zh-CN/v1.6.md>`_
+`1.6 guide <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/v1.6.md>`_ ·
+`1.6 中文指南 <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/zh-CN/v1.6.md>`_
 
 Review and revise in 1.7 / 1.7 审查与修订
 -------------------------------------------------------------------------------
@@ -194,8 +194,8 @@ LaTeX、Markdown 和 Quarto 共用保留原始字节的受保护补丁；错误/
 会阻止机械改数值。可直接复用已复核实验定义进入候选复核，减少重复填写。
 本版 Word/PDF 仍保持只读。
 
-`Task guide <https://github.com/amos689/paperdelta/blob/main/docs/tasks.md>`_ ·
-`按任务开始 <https://github.com/amos689/paperdelta/blob/main/docs/zh-CN/tasks.md>`_
+`Task guide <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/tasks.md>`_ ·
+`按任务开始 <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/zh-CN/tasks.md>`_
 
 
 Incremental ongoing checks (1.9)
@@ -212,8 +212,8 @@ Studio 与 watch 持续审查使用有界进程内缓存，复用未变的文档
 使用 ``paperdelta watch --no-cache`` 可以完整重检；缓存不保存接受决定或磁盘状态，
 升级后从空缓存开始。
 
-`Incremental checks <https://github.com/amos689/paperdelta/blob/main/docs/v1.9.md>`_ ·
-`增量检查 <https://github.com/amos689/paperdelta/blob/main/docs/zh-CN/v1.9.md>`_
+`Incremental checks <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/v1.9.md>`_ ·
+`增量检查 <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/zh-CN/v1.9.md>`_
 
 Agent evidence review (2.0)
 ----------------------------------------
@@ -230,5 +230,5 @@ budget. Mapping tools never accept bindings or execute manuscript code.
 实验身份正确。分阶段会话在十六次动作预算内最多允许四次明确撤回；映射工具不接受
 绑定，也不执行论文代码。
 
-`Agent evidence review <https://github.com/amos689/paperdelta/blob/main/docs/v2.0.md>`_ ·
-`Agent 证据审查 <https://github.com/amos689/paperdelta/blob/main/docs/zh-CN/v2.0.md>`_
+`Agent evidence review <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/v2.0.md>`_ ·
+`Agent 证据审查 <https://github.com/Fanglei-Liu/paperdelta/blob/main/docs/zh-CN/v2.0.md>`_

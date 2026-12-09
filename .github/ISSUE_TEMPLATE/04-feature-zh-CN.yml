@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        [Switch to English](https://github.com/amos689/paperdelta/issues/new?template=03-feature-en.yml)。
+        [Switch to English](https://github.com/Fanglei-Liu/paperdelta/issues/new?template=03-feature-en.yml)。
         请使用原创或合成样例描述工作流，不要提交私人研究材料。
   - type: textarea
     id: problem

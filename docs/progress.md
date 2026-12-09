@@ -13,9 +13,9 @@ Started 2026-10-02; updated 2026-10-03 Sydney time. The v0.2 history is recorded
 validation. The owner accepts local machine tests and developer/first-user
 judgment before launch. Independent feedback follows launch. Native Apple Silicon Mac
 validation is now [recorded](macos-validation-2026-10-03.md). Subsequent remote
-validation is tracked by [commit in Actions](https://github.com/amos689/paperdelta/actions/workflows/ci.yml);
+validation is tracked by [commit in Actions](https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml);
 public artifacts and release-specific limits are listed in
-[GitHub Releases](https://github.com/amos689/paperdelta/releases).
+[GitHub Releases](https://github.com/Fanglei-Liu/paperdelta/releases).
 
 ## v0.2 implementation and recorded checkpoints
 
@@ -29,7 +29,7 @@ public artifacts and release-specific limits are listed in
 | Shared builder / MCP | Thirteen read-only tools, enum choices and available stages; no acceptance or paper writes | [Builder checkpoint](evidence/v0.2-builder.json): 226 passed, 3 POSIX skips; real stdio staged proposal test |
 | Local model follow-ups | Separate v2/v3 protocols and raw failures | [Results](staged-model-evaluation.md): v2 0/12 valid actions, v3 3/15; neither produced a valid complete proposal or required abstention |
 | Documentation | 28 paired maintained pages, executable bilingual tutorial, current screenshots and demo captions | [Contribution rules](../CONTRIBUTING.md), [final acceptance](v0.2-acceptance.md) |
-| Privacy | Repository commit email and maintainer metadata use the verified GitHub noreply address | `101008326+amos689@users.noreply.github.com`; no global identity changes |
+| Privacy | Repository commit email and maintainer metadata use the verified GitHub noreply address | `101008326+Fanglei-Liu@users.noreply.github.com`; no global identity changes |
 
 The [final acceptance](v0.2-acceptance.md) now adds Windows installed-wheel matrices,
 Linux execution and environment correction, corpus/compatibility/browser/performance,
