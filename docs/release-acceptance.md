@@ -58,3 +58,9 @@ Independent users, three first-use observations, onboarding/comparison timings,
 macOS and remote CI are follow-up work, not incomplete gates for this historical
 acceptance. Use the [post-launch protocol](first-use-trial.md) for actual feedback;
 do not count machine records as human data.
+
+## Zenodo archive
+
+Publishing a GitHub Release archives its source commit as a new version of [the existing DOI series](https://doi.org/10.5281/zenodo.24869021). Keep Zenodo’s native GitHub integration disabled for this repository. The workflow uses the repository secret `ZENODO_TOKEN` and the Actions variable `ZENODO_ARCHIVE_ENABLED=true`.
+
+Run **Zenodo release archive** manually to check the account and series without publishing. If an archive job is interrupted, rerun the original release job. It checks published versions and resumes a matching draft. An unrelated open draft must be reviewed in Zenodo before retrying.

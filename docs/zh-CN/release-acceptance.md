@@ -54,3 +54,9 @@
 真人反馈、三次首次使用及接入耗时、竞品操作耗时对比、macOS 和远程 CI
 放到后续工作，不是本次验收的待完成条件。收集真实反馈时继续使用
 [上线后反馈方案](first-use-trial.md)，不将本次机器记录计作真人数据。
+
+## Zenodo 归档
+
+发布 GitHub Release 后，工作流将该提交的源码 ZIP 归入[原有 DOI 系列](https://doi.org/10.5281/zenodo.24869021)。该仓库的 Zenodo 原生 GitHub 集成应保持关闭。工作流使用仓库 secret `ZENODO_TOKEN` 和 Actions 变量 `ZENODO_ARCHIVE_ENABLED=true`。
+
+手动运行 **Zenodo release archive** 只检查账号和 DOI 系列。归档中断时，可重新运行原 Release 作业；它会查重并续传匹配的草稿。若已有其他草稿，请先在 Zenodo 核对。
