@@ -13,6 +13,7 @@
   <a href="https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml"><img src="https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml/badge.svg?branch=main" alt="跨平台检查状态"></a>
   <a href="https://github.com/Fanglei-Liu/paperdelta/releases/tag/v2.0.0"><img src="docs/assets/badges/release.svg" alt="正式版 2.0.0"></a>
   <a href="LICENSE"><img src="docs/assets/badges/license.zh-CN.svg" alt="原创代码采用 MIT 许可"></a>
+  <a href="https://doi.org/10.5281/zenodo.24869021"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24869021.svg" alt="PaperDelta 项目的 Zenodo DOI"></a>
 </p>
 
 <p align="center">
