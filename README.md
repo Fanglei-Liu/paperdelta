@@ -13,6 +13,7 @@
   <a href="https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml"><img src="https://github.com/Fanglei-Liu/paperdelta/actions/workflows/ci.yml/badge.svg?branch=main" alt="Cross-platform checks"></a>
   <a href="https://github.com/Fanglei-Liu/paperdelta/releases/tag/v2.0.0"><img src="docs/assets/badges/release.svg" alt="Release 2.0.0"></a>
   <a href="LICENSE"><img src="docs/assets/badges/license.en.svg" alt="MIT license for original code"></a>
+  <a href="https://doi.org/10.5281/zenodo.24869021"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24869021.svg" alt="Zenodo DOI for PaperDelta"></a>
 </p>
 
 <p align="center">
